@@ -215,7 +215,10 @@ Using protective measures such as windshield covers and parking in sheltered are
 
 ***
 
-Contact Details
+# Contact Details
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/0bb365a7-6f82-421a-bb5e-bccdb6fb0343" />
+
 
 **Business name, address & phone number**
 
