@@ -13,6 +13,8 @@ The Niagara Escarpment, a UNESCO World Biosphere Reserve, adds a sense of advent
 
 ![Uploading image.png…](https://storage.penzu.com/g/YTsU8NzY3RdS73Eo)
 
+Map Url : [https://maps.app.goo.gl/yhZa1qHDRADrA6xh8](https://maps.app.goo.gl/yhZa1qHDRADrA6xh8)
+
 
 For families seeking outdoor fun, Burlington boasts an array of parks such as Spencer Smith Park, which features playgrounds, picnic areas, and open spaces ideal for kite flying or casual sports. Seasonal festivals and events often take place here, bringing communities together while celebrating the outdoors. Its proximity to the waterfront also allows for combined activities like walking the pier or enjoying a lakeside snack after an active day.
 Cycling enthusiasts find Burlington particularly accommodating, with a network of bike-friendly paths connecting neighborhoods, parks, and the waterfront. Trails like the LaSalle Park Trail cater to both casual riders and those seeking a more strenuous ride along hilly terrain. Bike rentals and guided tours are also available, ensuring that visitors can enjoy the outdoors even without bringing their own gear.
@@ -48,6 +50,10 @@ Burlington, ON L7S 1T5
 
 
 ![Uploading image.png…](https://storage.penzu.com/g/MtNPmrYq2qN63gsd)
+
+Map Url : [https://maps.app.goo.gl/SMoiYSfm4hZaA8xv7](https://maps.app.goo.gl/SMoiYSfm4hZaA8xv7)
+
+
 
 
 [Autoglass Legend on website3.me](https://autoglasslegend.website3.me/)
