@@ -1,7 +1,14 @@
+
+![Uploading image.png…](blob:https://lite.evernote.com/bb937ecc-cddf-4957-a3e1-480f6f41d1fb)
+
+
+
 Burlington, ON, offers a captivating blend of natural beauty and accessible outdoor activities, making it a top destination for adventure enthusiasts. Nestled along the western shore of Lake Ontario and framed by the Niagara Escarpment, the city boasts diverse landscapes that invite residents and visitors alike to explore its parks, trails, and waterfronts. Whether you're seeking a tranquil walk through nature or an adrenaline-pumping excursion, Burlington provides a remarkable playground for outdoor adventure.
 
 
 One of the city’s crown jewels is Royal Botanical Gardens, which spans over 2,700 acres of meticulously maintained gardens, natural trails, and wildlife habitats. Here, hikers and nature lovers can explore a range of trails that wind through forests, wetlands, and meadows, offering opportunities for birdwatching and photography. The seasonal changes bring unique experiences, from vibrant spring blooms to serene snow-covered pathways in winter.
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d524664.114118804!2d-80.35976580269977!3d43.410737653304444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b63d2965d93b7%3A0xa44a27764c2b554f!2sBurlington%2C%20ON!5e0!3m2!1sen!2sca!4v1772378716020!5m2!1sen!2sca" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 
 
 For those who enjoy water-based activities, Burlington’s waterfront along Burlington Bay is a haven for boating, kayaking, and paddleboarding. The well-maintained Burlington Waterfront Trail stretches several kilometers, providing scenic views of the lake, marinas, and sunsets over the horizon. Cyclists and joggers also favor this route, making it a vibrant spot for both leisure and exercise while connecting with nature.
@@ -165,9 +172,13 @@ Contact Details
 **Business name, address & phone number**
 
 Autoglass Legend
-850 Legion Rd Unit 13, 
+
+850 Legion Rd Unit 13,
+ 
 Burlington, ON L7S 1T5
+
 +1 (905) 719-9909
+
 
 
 
